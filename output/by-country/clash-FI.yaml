@@ -5,13 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - netmix
-  server: 94.183.164.119
-  port: 24433
+  server: 89.167.80.209
+  port: 443
   udp: true
-  type: hysteria2
-  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  sni: 94.183.164.119
-  skip-cert-verify: true
+  type: vless
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: edge-test-01.arrowinout.com
+  skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 02 - netmix
   server: 201.58.176.19
   port: 443
@@ -26,18 +27,18 @@ proxies:
   servername: lesson9.schoolpizorbz.xyz
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 03 - netmix
-  server: 2.27.122.255
+  server: 83.143.112.79
   port: 443
   udp: true
   type: vless
-  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
-    short-id: d52d3ecf49447c2a
-  servername: sun9-37.userapi.com
-  client-fingerprint: qq
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 04 - netmix
   server: 31.76.21.252
   port: 443
@@ -52,18 +53,20 @@ proxies:
   servername: lesson5.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 05 - netmix
-  server: mail1.besttotaldns.com
+  server: 2.27.122.255
   port: 443
   udp: true
   type: vless
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
+  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
   flow: xtls-rprx-vision
   tls: true
-  servername: mail1.besttotaldns.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
+    short-id: d52d3ecf49447c2a
+  servername: sun9-37.userapi.com
+  client-fingerprint: qq
 - name: 🇫🇮 芬兰 (Finland) 06 - netmix
-  server: lesson13.schoolpizorbz.xyz
+  server: 48.102.138.212
   port: 443
   udp: true
   type: vless
@@ -76,16 +79,13 @@ proxies:
   servername: lesson13.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 07 - netmix
-  server: 85.8.201.186
-  port: 443
+  server: 94.183.164.119
+  port: 24433
   udp: true
-  type: vless
-  uuid: 7aa77858-f235-000c-9434-7ab060848b17
-  flow: xtls-rprx-vision
-  tls: true
-  servername: cdn.mornismp.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  type: hysteria2
+  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  sni: 94.183.164.119
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select

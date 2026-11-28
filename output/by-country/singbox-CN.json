@@ -5,25 +5,28 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix",
-      "server": "Ir.wbzo.ir",
-      "server_port": 2070,
-      "uuid": "b7e3e8af-d1ca-45da-a95f-8b9ad77398b1",
-      "security": "auto"
+      "tag": "🇨🇳 CN 01 - netmix",
+      "server": "120.48.133.162",
+      "server_port": 10086,
+      "uuid": "c89f8a9e-a2c4-480e-b9af-debc1998b725",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix"
+        "🇨🇳 CN 01 - netmix"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix"
+        "🇨🇳 CN 01 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
