@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇹 奥地利 (Austria) 02 - netmix
-  server: leviko-at0752.shopingggg.ir
+  server: 154.47.19.225
   port: 1270
   udp: true
   type: vmess
@@ -22,6 +22,27 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇦🇹 奥地利 (Austria) 03 - netmix
+  server: 152.53.1.57
+  port: 8388
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+- name: 🇦🇹 奥地利 (Austria) 04 - netmix
+  server: aus.foldandflyhigh.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
+  tls: true
+  servername: aus.foldandflyhigh.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: aus.foldandflyhigh.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +50,8 @@ proxy-groups:
   - AUTO
   - 🇦🇹 奥地利 (Austria) 01 - netmix
   - 🇦🇹 奥地利 (Austria) 02 - netmix
+  - 🇦🇹 奥地利 (Austria) 03 - netmix
+  - 🇦🇹 奥地利 (Austria) 04 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +59,7 @@ proxy-groups:
   proxies:
   - 🇦🇹 奥地利 (Austria) 01 - netmix
   - 🇦🇹 奥地利 (Austria) 02 - netmix
+  - 🇦🇹 奥地利 (Austria) 03 - netmix
+  - 🇦🇹 奥地利 (Austria) 04 - netmix
 rules:
 - MATCH,PROXIES

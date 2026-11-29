@@ -5,63 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - netmix
-  server: 143.20.71.68
-  port: 28014
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - netmix
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%e2%81%bf%c3%9f%c2%ab%e2%81%bf%c3%9f
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - netmix
-  server: 116.213.43.43
-  port: 11106
-  udp: true
-  type: vless
-  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
-    short-id: da12e31124830d42
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - netmix
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.89
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - netmix
-  server: leviko-hk5202.shopingggg.ir
-  port: 31001
-  udp: true
-  type: vless
-  uuid: 12a4f736-2238-49ee-831f-5516f15cc951
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lzpIiMqHXas_qayw-HvrySb78FNkVroBOqniwqPXPzY
-    short-id: 39793bc4708abbbb
-  servername: mensura.cdn-apple.com
-  client-fingerprint: ''
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - netmix
-  server: vpn-hk-004.fastervpn.world
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - netmix
   server: 8.210.92.38
   port: 443
   udp: true
@@ -74,54 +17,67 @@ proxies:
     short-id: d78318845237d9a9
   servername: www.ebay.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - netmix
-  server: jp2game.xyy123.win
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - netmix
+  server: 202.146.222.174
   port: 443
   udp: true
-  type: vless
-  uuid: 330a570e-c0ba-4a9d-8e37-d20540cc8eaa
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KBPuCiAKJQQtlsodm5MIBFfYf-TGsrjCK5GGJzJJli4
-    short-id: 6a3c0a718181
-  servername: stg.nvbugspro.nvidia.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - netmix
-  server: free.fugui.lol
-  port: 54075
-  udp: true
-  type: vless
-  uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-    short-id: fa514b83
-  servername: swdist.apple.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - netmix
-  server: 23.141.172.229
-  port: 50541
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/oneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - netmix
+  server: 202.146.222.29
+  port: 443
   udp: true
   type: hysteria2
-  password: ePPsH1bMFD
-  sni: is1-ssl.mzstatic.com
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: www.bing.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - netmix
-  server: 162.19.192.89
-  port: 16622
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - netmix
+  server: 202.146.222.89
+  port: 443
   udp: true
-  type: vmess
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-  alterId: 0
-  cipher: auto
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - netmix
+  server: vpn-hk-004.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - netmix
+  server: 185.206.171.66
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  tls: true
+  servername: senflarelink-node-7uv.pages.dev
+  skip-cert-verify: true
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - netmix
+      Host: senflarelink-node-7uv.pages.dev
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - netmix
+  server: 116.213.43.43
+  port: 11106
+  udp: true
+  type: vless
+  uuid: 2e7bd251-52be-4ffa-b79e-108e1fe07185
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: -13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns
+    short-id: da12e31124830d42
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - netmix
   server: 116.213.43.43
   port: 11103
   udp: true
@@ -134,6 +90,68 @@ proxies:
     short-id: 9564e1a7a1cf8b3a
   servername: www.apple.com
   client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - netmix
+  server: 37.221.76.116
+  port: 2091
+  udp: true
+  type: vless
+  uuid: c4d6567e-c46e-410f-95ab-ac3a61e030f3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
+    short-id: 08a4b1f473932632
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - netmix
+  server: free.fugui.lol
+  port: 54075
+  udp: true
+  type: vless
+  uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+  servername: swdist.apple.com
+  client-fingerprint: ios
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - netmix
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: nas.aizhzo.com
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - netmix
+  server: 162.19.192.89
+  port: 16622
+  udp: true
+  type: vmess
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - netmix
+  server: 37.221.76.117
+  port: 2091
+  udp: true
+  type: vless
+  uuid: c4d6567e-c46e-410f-95ab-ac3a61e030f3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k
+    short-id: 08a4b1f473932632
+  servername: www.apple.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -151,6 +169,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 10 - netmix
   - 🇭🇰 中国香港 (Hong Kong) 11 - netmix
   - 🇭🇰 中国香港 (Hong Kong) 12 - netmix
+  - 🇭🇰 中国香港 (Hong Kong) 13 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -168,5 +187,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 10 - netmix
   - 🇭🇰 中国香港 (Hong Kong) 11 - netmix
   - 🇭🇰 中国香港 (Hong Kong) 12 - netmix
+  - 🇭🇰 中国香港 (Hong Kong) 13 - netmix
 rules:
 - MATCH,PROXIES
