@@ -5,13 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - netmix
-  server: dog-tw.kunlun01dns.com
-  port: 21034
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
   udp: true
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
+  type: anytls
+  password: 0324fbc29561
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - netmix
   server: rtifgjdr.df6h451rh.xin
   port: 443
