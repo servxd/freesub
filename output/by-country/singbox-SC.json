@@ -4,29 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - netmix",
-      "server": "201.4.100.9",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "betmenvpn.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - netmix",
       "server": "45.207.207.25",
       "server_port": 443,
       "method": "aes-256-gcm",
@@ -34,28 +13,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - netmix",
-      "server": "196.196.149.81",
-      "server_port": 443,
-      "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "7aa271t.es1.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE",
-          "short_id": "42426c882c5fcd41"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - netmix",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
       "server": "46.29.255.123",
       "server_port": 59539,
       "uuid": "30572b57-f5ab-4eb8-82d4-a24d399b99f6",
@@ -65,7 +23,7 @@
         "server_name": "cloudflare-dns.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -80,9 +38,7 @@
       "outbounds": [
         "auto",
         "🇸🇨 塞舌尔 (Seychelles) 01 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - netmix"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - netmix"
       ]
     },
     {
@@ -90,9 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 塞舌尔 (Seychelles) 01 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 03 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - netmix"
+        "🇸🇨 塞舌尔 (Seychelles) 02 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

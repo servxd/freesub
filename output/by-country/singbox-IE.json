@@ -6,6 +6,48 @@
     {
       "type": "vless",
       "tag": "🇮🇪 爱尔兰 (Ireland) 01 - netmix",
+      "server": "83.141.91.114",
+      "server_port": 443,
+      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "addons.mozilla.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o",
+          "short_id": "1ef51449"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 02 - netmix",
+      "server": "83.141.91.113",
+      "server_port": 443,
+      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "addons.mozilla.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "kka6kazYL9plTzCtPdFAWXxGFgdXYPcoJH47kCFNimI",
+          "short_id": "388b930d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇪 爱尔兰 (Ireland) 03 - netmix",
       "server": "83.141.74.58",
       "server_port": 443,
       "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
@@ -25,33 +67,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 02 - netmix",
-      "server": "176.108.253.210",
-      "server_port": 443,
-      "uuid": "5c9c01b2-91dd-44d9-90de-318e9c94308d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "river-3-369.rtbcdn.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "PaQb6LRErhK7aFR5SCK205gr5fxCtYRUJSBGCXOs51o",
-          "short_id": "1ef51449"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇪 爱尔兰 (Ireland) 01 - netmix",
-        "🇮🇪 爱尔兰 (Ireland) 02 - netmix"
+        "🇮🇪 爱尔兰 (Ireland) 02 - netmix",
+        "🇮🇪 爱尔兰 (Ireland) 03 - netmix"
       ]
     },
     {
@@ -59,7 +81,8 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇪 爱尔兰 (Ireland) 01 - netmix",
-        "🇮🇪 爱尔兰 (Ireland) 02 - netmix"
+        "🇮🇪 爱尔兰 (Ireland) 02 - netmix",
+        "🇮🇪 爱尔兰 (Ireland) 03 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
