@@ -18,29 +18,18 @@ proxies:
   servername: frames.larchstatic.com
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - netmix
-  server: 82.202.182.12
-  port: 5269
+  server: 176.100.36.37
+  port: 443
   udp: true
   type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
-    short-id: 9473acb8aaf08627
-  servername: max.ru
-  client-fingerprint: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 03 - netmix
-  server: 82.202.182.32
-  port: 5269
-  udp: true
-  type: vless
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  tls: true
-  reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: 4b198dc3bfffb7af
-  servername: max.ru
-  client-fingerprint: qq
+    public-key: PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws
+    short-id: 95c9f24dd9ad36d3
+  servername: c46805t.ee3.h1clayd.click
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,7 +37,6 @@ proxy-groups:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - netmix
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - netmix
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,6 +44,5 @@ proxy-groups:
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - netmix
   - 🇪🇪 爱沙尼亚 (Estonia) 02 - netmix
-  - 🇪🇪 爱沙尼亚 (Estonia) 03 - netmix
 rules:
 - MATCH,PROXIES
