@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇨🇳 CN 01 (移动家宽) - netmix
   server: dog-hk.kunlun01dns.com
-  port: 21019
+  port: 21022
   udp: true
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
@@ -14,7 +14,7 @@ proxies:
   cipher: auto
 - name: 🇨🇳 CN 02 (移动家宽) - netmix
   server: dog-hk.kunlun01dns.com
-  port: 21021
+  port: 21019
   udp: true
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2

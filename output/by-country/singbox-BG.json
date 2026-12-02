@@ -7,17 +7,17 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - netmix",
       "server": "213.183.63.60",
-      "server_port": 9066,
+      "server_port": 9085,
       "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
+      "password": "9ej82EKe2gq7gLAM"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - netmix",
       "server": "213.183.63.60",
-      "server_port": 9061,
+      "server_port": 9028,
       "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
+      "password": "9eeJ2fwnZA5Fxgz8"
     },
     {
       "type": "shadowsocks",
@@ -31,75 +31,49 @@
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - netmix",
       "server": "213.183.63.60",
-      "server_port": 9028,
+      "server_port": 9049,
       "method": "aes-256-cfb",
-      "password": "9eeJ2fwnZA5Fxgz8"
+      "password": "PRBf4BS2HvJqtWxY"
     },
     {
       "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - netmix",
       "server": "213.183.63.60",
-      "server_port": 9085,
+      "server_port": 9029,
       "method": "aes-256-cfb",
-      "password": "9ej82EKe2gq7gLAM"
+      "password": "dU3DSNS8wYPXzEKw"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - netmix",
-      "server": "185.120.136.187",
-      "server_port": 8443,
-      "uuid": "ee77291e-68c9-4eb8-8da0-53fe8350077d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bunny.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "92bt1gYq9EAz3SSOtKDrmqnbetNcaStEDicwrFg0_Rc",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - netmix",
-      "server": "213.183.63.60",
-      "server_port": 9098,
-      "method": "aes-256-cfb",
-      "password": "aLpQtfEZe445QyHk"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - netmix",
       "server": "213.183.63.60",
       "server_port": 9064,
       "method": "aes-256-cfb",
       "password": "cp8pRSUAyLhTfVWH"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - netmix",
+      "server": "213.183.63.60",
+      "server_port": 9061,
+      "method": "aes-256-cfb",
+      "password": "4R3hUfZ2FHhDmNcP"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - netmix",
+      "server": "213.183.63.60",
+      "server_port": 9066,
+      "method": "aes-256-cfb",
+      "password": "2KUaE2a8NWTvuCZ3"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 09 - netmix",
-      "server": "170.168.43.28",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "betmenvpn.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
-          "short_id": "c8ac2d3510a3907b"
-        }
-      }
+      "server": "213.183.63.60",
+      "server_port": 9098,
+      "method": "aes-256-cfb",
+      "password": "aLpQtfEZe445QyHk"
     },
     {
       "type": "vless",
@@ -125,36 +99,21 @@
     {
       "type": "vless",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 11 - netmix",
-      "server": "213.183.53.49",
-      "server_port": 8465,
-      "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
+      "server": "170.168.43.28",
+      "server_port": 443,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "packs.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 12 - netmix",
-      "server": "213.183.45.22",
-      "server_port": 8565,
-      "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.mozilla.org",
+        "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0",
-          "short_id": "82721ffd"
+          "public_key": "vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA",
+          "short_id": "c8ac2d3510a3907b"
         }
       }
     },
@@ -173,8 +132,7 @@
         "🇧🇬 保加利亚 (Bulgaria) 08 - netmix",
         "🇧🇬 保加利亚 (Bulgaria) 09 - netmix",
         "🇧🇬 保加利亚 (Bulgaria) 10 - netmix",
-        "🇧🇬 保加利亚 (Bulgaria) 11 - netmix",
-        "🇧🇬 保加利亚 (Bulgaria) 12 - netmix"
+        "🇧🇬 保加利亚 (Bulgaria) 11 - netmix"
       ]
     },
     {
@@ -191,8 +149,7 @@
         "🇧🇬 保加利亚 (Bulgaria) 08 - netmix",
         "🇧🇬 保加利亚 (Bulgaria) 09 - netmix",
         "🇧🇬 保加利亚 (Bulgaria) 10 - netmix",
-        "🇧🇬 保加利亚 (Bulgaria) 11 - netmix",
-        "🇧🇬 保加利亚 (Bulgaria) 12 - netmix"
+        "🇧🇬 保加利亚 (Bulgaria) 11 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,21 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - netmix
-  server: 82.152.132.211
-  port: 8044
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
-- name: 🇷🇴 罗马尼亚 (Romania) 02 - netmix
-  server: 185.156.44.99
-  port: 443
-  udp: true
-  type: hysteria2
-  password: gf1:gfhysteria2024
-  sni: www.amazon.com
-  skip-cert-verify: true
-- name: 🇷🇴 罗马尼亚 (Romania) 03 - netmix
   server: 46.28.67.55
   port: 443
   udp: true
@@ -32,6 +17,40 @@ proxies:
     short-id: d06d78e974491b6e
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇷🇴 罗马尼亚 (Romania) 02 - netmix
+  server: 172.67.209.246
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-3491f38fc8f6
+  tls: true
+  servername: rezblheru5ds.8cznx9eeukls.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/3491f38fc8f6/loc-0
+    headers:
+      Host: rezblheru5ds.8cznx9eeukls.workers.dev
+- name: 🇷🇴 罗马尼亚 (Romania) 03 - netmix
+  server: 195.137.226.81
+  port: 2087
+  udp: true
+  type: trojan
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  sni: gtavi.xelviro.ir
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss
+- name: 🇷🇴 罗马尼亚 (Romania) 04 - netmix
+  server: 185.156.44.99
+  port: 443
+  udp: true
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  sni: whatsapp.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -40,6 +59,7 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 01 - netmix
   - 🇷🇴 罗马尼亚 (Romania) 02 - netmix
   - 🇷🇴 罗马尼亚 (Romania) 03 - netmix
+  - 🇷🇴 罗马尼亚 (Romania) 04 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,5 +68,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 01 - netmix
   - 🇷🇴 罗马尼亚 (Romania) 02 - netmix
   - 🇷🇴 罗马尼亚 (Romania) 03 - netmix
+  - 🇷🇴 罗马尼亚 (Romania) 04 - netmix
 rules:
 - MATCH,PROXIES
