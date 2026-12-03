@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇶 AQ 01 - netmix
-  server: 2.27.26.144
+- name: 🇦🇱 AL 01 - netmix
+  server: 45.89.60.132
   port: 443
   udp: true
   type: vless
-  uuid: 69795cb7-77be-4b9a-8e1f-66a4d75b3e0b
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8
-    short-id: 90f9d05bf95cb335
-  servername: aq-1.global-cdn.org
-  client-fingerprint: firefox
+    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
+    short-id: 6ba85179
+  servername: bampersklad-20261130.autorazbor.org
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇦🇶 AQ 01 - netmix
+  - 🇦🇱 AL 01 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇶 AQ 01 - netmix
+  - 🇦🇱 AL 01 - netmix
 rules:
 - MATCH,PROXIES

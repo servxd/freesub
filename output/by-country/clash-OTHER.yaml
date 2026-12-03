@@ -5,59 +5,146 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - netmix
-  server: 8.47.69.0
+  server: 104.27.0.1
   port: 443
   udp: true
   type: vless
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl-53580685
-    headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: 🌐 其他地区 (Other) 02 - netmix
-  server: 8.47.69.0
-  port: 443
-  udp: true
-  type: vless
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
-  tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /vl-53580685
+    path: /tyxyws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 02 - netmix
+  server: 188.114.99.137
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 03 - netmix
   server: 188.114.99.137
-  port: 80
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 04 - netmix
+  server: 188.114.99.137
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 05 - netmix
+  server: 188.114.99.137
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 06 - netmix
+  server: cf.0sm.com
+  port: 443
   udp: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 🌐 其他地区 (Other) 04 - netmix
-  server: 188.114.99.137
-  port: 80
+- name: 🌐 其他地区 (Other) 07 - netmix
+  server: cf.0sm.com
+  port: 443
   udp: true
   type: vmess
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
   network: ws
   ws-opts:
     path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 08 - netmix
+  server: cf.0sm.com
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 09 - netmix
+  server: cf.0sm.com
+  port: 443
+  udp: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
     headers:
       Host: vmess.lbw666.dpdns.org
 proxy-groups:
@@ -69,6 +156,11 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - netmix
   - 🌐 其他地区 (Other) 03 - netmix
   - 🌐 其他地区 (Other) 04 - netmix
+  - 🌐 其他地区 (Other) 05 - netmix
+  - 🌐 其他地区 (Other) 06 - netmix
+  - 🌐 其他地区 (Other) 07 - netmix
+  - 🌐 其他地区 (Other) 08 - netmix
+  - 🌐 其他地区 (Other) 09 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,5 +170,10 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - netmix
   - 🌐 其他地区 (Other) 03 - netmix
   - 🌐 其他地区 (Other) 04 - netmix
+  - 🌐 其他地区 (Other) 05 - netmix
+  - 🌐 其他地区 (Other) 06 - netmix
+  - 🌐 其他地区 (Other) 07 - netmix
+  - 🌐 其他地区 (Other) 08 - netmix
+  - 🌐 其他地区 (Other) 09 - netmix
 rules:
 - MATCH,PROXIES
