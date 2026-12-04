@@ -1,0 +1,27 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix
+  server: 206.1.102.18
+  port: 34315
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: 4kvZP4tB/2+lEz5nwbxbm6LTA91i+7GYKfRguljJsIU=:YdUcxD0soko3QdPJ5i/MQDxyUCYfm4+p4VA+bTysb2s=
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix
+rules:
+- MATCH,PROXIES

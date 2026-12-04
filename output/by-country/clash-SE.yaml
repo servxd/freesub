@@ -12,6 +12,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - netmix
+  server: 5.178.109.174
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 5.178.109.174
+- name: 🇸🇪 瑞典 (Sweden) 03 - netmix
   server: 138.199.55.246
   port: 52014
   udp: true
@@ -24,7 +35,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 03 - netmix
+- name: 🇸🇪 瑞典 (Sweden) 04 - netmix
   server: 62.93.166.168
   port: 52014
   udp: true
@@ -37,44 +48,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 04 - netmix
-  server: 88.216.130.34
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  tls: true
-  reality-opts:
-    public-key: EKVT5heetj1N0oZw-GgZqPc5TNnOTRFKfPdSZvQpmCI
-    short-id: 349f9f0a3b3c50ea
-  servername: push.shiftsforge.com
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: stats.v1.MetricsService
 - name: 🇸🇪 瑞典 (Sweden) 05 - netmix
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 06 - netmix
-  server: 138.199.55.230
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 07 - netmix
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -83,33 +57,10 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 08 - netmix
-  server: 6d0d3ct.se1.h1clayd.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  tls: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se1.h1clayd.click
-  client-fingerprint: ''
-- name: 🇸🇪 瑞典 (Sweden) 09 - netmix
-  server: 5.178.109.174
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
 proxy-groups:
 - name: PROXIES
   type: select
@@ -120,10 +71,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 03 - netmix
   - 🇸🇪 瑞典 (Sweden) 04 - netmix
   - 🇸🇪 瑞典 (Sweden) 05 - netmix
-  - 🇸🇪 瑞典 (Sweden) 06 - netmix
-  - 🇸🇪 瑞典 (Sweden) 07 - netmix
-  - 🇸🇪 瑞典 (Sweden) 08 - netmix
-  - 🇸🇪 瑞典 (Sweden) 09 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -134,9 +81,5 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 03 - netmix
   - 🇸🇪 瑞典 (Sweden) 04 - netmix
   - 🇸🇪 瑞典 (Sweden) 05 - netmix
-  - 🇸🇪 瑞典 (Sweden) 06 - netmix
-  - 🇸🇪 瑞典 (Sweden) 07 - netmix
-  - 🇸🇪 瑞典 (Sweden) 08 - netmix
-  - 🇸🇪 瑞典 (Sweden) 09 - netmix
 rules:
 - MATCH,PROXIES

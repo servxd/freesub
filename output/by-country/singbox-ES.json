@@ -7,53 +7,13 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 - netmix",
       "server": "5.188.181.201",
-      "server_port": 9030,
-      "method": "aes-256-cfb",
-      "password": "GeregetR8cvQHzYr"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 02 - netmix",
-      "server": "5.188.181.201",
       "server_port": 9019,
       "method": "aes-256-cfb",
       "password": "GA9KzeEgvfxNrgmM"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 03 - netmix",
-      "server": "5.188.181.201",
-      "server_port": 9014,
-      "method": "aes-256-cfb",
-      "password": "KnJGad3FqTvjqbaX"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 04 - netmix",
-      "server": "5.188.181.201",
-      "server_port": 9003,
-      "method": "aes-256-cfb",
-      "password": "JdmRK9gMEqFgs8nP"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 05 - netmix",
-      "server": "5.188.181.201",
-      "server_port": 9027,
-      "method": "aes-256-cfb",
-      "password": "EXN3S3eQpjE7EJu8"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 06 - netmix",
-      "server": "5.188.181.201",
-      "server_port": 9054,
-      "method": "aes-256-cfb",
-      "password": "VcFuyXvND2yQWSFY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 07 - netmix",
+      "tag": "🇪🇸 西班牙 (Spain) 02 - netmix",
       "server": "108.181.121.170",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -61,15 +21,47 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 08 - netmix",
+      "tag": "🇪🇸 西班牙 (Spain) 03 - netmix",
+      "server": "108.181.121.178",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "WSyL4XTwNsdv"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 04 - netmix",
       "server": "5.188.181.201",
-      "server_port": 9041,
+      "server_port": 9040,
       "method": "aes-256-cfb",
-      "password": "U6qnYRhfyDmn8sgn"
+      "password": "p9z5BVADH2YFs3MN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 05 - netmix",
+      "server": "5.188.181.201",
+      "server_port": 9000,
+      "method": "aes-256-cfb",
+      "password": "a3GFYt36Sm82Vys9"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 06 - netmix",
+      "server": "5.188.181.201",
+      "server_port": 9030,
+      "method": "aes-256-cfb",
+      "password": "GeregetR8cvQHzYr"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 07 - netmix",
+      "server": "5.188.181.201",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 09 - netmix",
+      "tag": "🇪🇸 西班牙 (Spain) 08 - netmix",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -89,7 +81,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 10 - netmix",
+      "tag": "🇪🇸 西班牙 (Spain) 09 - netmix",
       "server": "194.87.45.118",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
@@ -98,7 +90,7 @@
         "server_name": "3146e2t.es15.h1clayd.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -109,31 +101,19 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 11 - netmix",
-      "server": "108.181.121.178",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "WSyL4XTwNsdv"
+      "tag": "🇪🇸 西班牙 (Spain) 10 - netmix",
+      "server": "5.188.181.201",
+      "server_port": 9001,
+      "method": "aes-256-cfb",
+      "password": "UkXRsXvR6buDMG2Y"
     },
     {
-      "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 12 - netmix",
-      "server": "196.242.3.9",
-      "server_port": 443,
-      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
-      "tls": {
-        "enabled": true,
-        "server_name": "c12d96t.es7.h1clayd.click",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w",
-          "short_id": "81aa48dc17a132ee"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 11 - netmix",
+      "server": "5.188.181.201",
+      "server_port": 9014,
+      "method": "aes-256-cfb",
+      "password": "KnJGad3FqTvjqbaX"
     },
     {
       "type": "selector",
@@ -150,8 +130,7 @@
         "🇪🇸 西班牙 (Spain) 08 - netmix",
         "🇪🇸 西班牙 (Spain) 09 - netmix",
         "🇪🇸 西班牙 (Spain) 10 - netmix",
-        "🇪🇸 西班牙 (Spain) 11 - netmix",
-        "🇪🇸 西班牙 (Spain) 12 - netmix"
+        "🇪🇸 西班牙 (Spain) 11 - netmix"
       ]
     },
     {
@@ -168,8 +147,7 @@
         "🇪🇸 西班牙 (Spain) 08 - netmix",
         "🇪🇸 西班牙 (Spain) 09 - netmix",
         "🇪🇸 西班牙 (Spain) 10 - netmix",
-        "🇪🇸 西班牙 (Spain) 11 - netmix",
-        "🇪🇸 西班牙 (Spain) 12 - netmix"
+        "🇪🇸 西班牙 (Spain) 11 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

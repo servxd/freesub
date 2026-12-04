@@ -13,29 +13,28 @@ proxies:
   sni: a7x2a06a22.boredgamings.xyz
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - netmix
-  server: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
+  server: 203.198.86.142
   port: 443
   udp: true
   type: hysteria2
-  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
-  sni: ccfc3b1d-tpneo0-u5ip77-duku.nw4.hyhuawei.com
+  password: 5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b
+  sni: 0d309893-tpp9c0-tvvhcz-tl32.nw4.hyhuawei.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - netmix
   server: dog-tw.kunlun01dns.com
-  port: 21036
+  port: 21035
   udp: true
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
   alterId: 0
   cipher: auto
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - netmix
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
+- name: 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - netmix
+  server: 206.1.102.18
+  port: 34315
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
-  skip-cert-verify: true
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: 4kvZP4tB/2+lEz5nwbxbm6LTA91i+7GYKfRguljJsIU=:YdUcxD0soko3QdPJ5i/MQDxyUCYfm4+p4VA+bTysb2s=
 - name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - netmix
   server: er8u54dh.df6h451rh.xin
   port: 443
@@ -44,13 +43,13 @@ proxies:
   password: 2902c46c8493
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - netmix
-  server: ibsdsf.df6h451rh.xin
-  port: 443
+- name: 🇰🇷 韩国 (South Korea) 06 (家宽) - netmix
+  server: ddrr1.tube-cat.com
+  port: 24977
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.kr2.cat.bilibili.com
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - netmix
   server: 5641sdds.df6h451rh.xin
@@ -60,13 +59,37 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - netmix
+- name: 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - netmix
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 09 (家宽) - netmix
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 10 (家宽) - netmix
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
   type: anytls
   password: 0324fbc29561
   sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 11 (家宽) - netmix
+  server: a54ge.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 0324fbc29561
+  sni: docs.microsoft.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -76,11 +99,14 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 01 (家宽) - netmix
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - netmix
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - netmix
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - netmix
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - netmix
   - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - netmix
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - netmix
+  - 🇰🇷 韩国 (South Korea) 06 (家宽) - netmix
   - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - netmix
-  - 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - netmix
+  - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - netmix
+  - 🇹🇼 中国台湾 (Taiwan) 09 (家宽) - netmix
+  - 🇹🇼 中国台湾 (Taiwan) 10 (家宽) - netmix
+  - 🇹🇼 中国台湾 (Taiwan) 11 (家宽) - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -89,10 +115,13 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 01 (家宽) - netmix
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - netmix
   - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - netmix
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - netmix
+  - 🇹🇷 土耳其 (Turkey) 04 (移动家宽) - netmix
   - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - netmix
-  - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - netmix
+  - 🇰🇷 韩国 (South Korea) 06 (家宽) - netmix
   - 🇭🇰 中国香港 (Hong Kong) 07 (家宽) - netmix
-  - 🇹🇼 中国台湾 (Taiwan) 08 (家宽) - netmix
+  - 🇭🇰 中国香港 (Hong Kong) 08 (家宽) - netmix
+  - 🇹🇼 中国台湾 (Taiwan) 09 (家宽) - netmix
+  - 🇹🇼 中国台湾 (Taiwan) 10 (家宽) - netmix
+  - 🇹🇼 中国台湾 (Taiwan) 11 (家宽) - netmix
 rules:
 - MATCH,PROXIES

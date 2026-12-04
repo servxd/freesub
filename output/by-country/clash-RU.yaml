@@ -16,66 +16,9 @@ proxies:
     public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
     short-id: 29455a3a790acbd0
   servername: mcsp.67resserv67.info
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇷🇺 俄罗斯 (Russia) 02 - netmix
-  server: 159.194.229.179
-  port: 443
-  udp: true
-  type: vless
-  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-  servername: static.rutube.ru
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 03 - netmix
-  server: 194.26.229.207
-  port: 4100
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: live.ok.ru
-- name: 🇷🇺 俄罗斯 (Russia) 04 - netmix
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: 103.88.243.142
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - netmix
-  server: 200.169.179.233
-  port: 443
-  udp: true
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇷🇺 俄罗斯 (Russia) 06 - netmix
-  server: 147.45.175.81
-  port: 443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xssite.webredirect.org
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 07 - netmix
-  server: 196.196.148.85
+  server: 196.245.153.104
   port: 443
   udp: true
   type: vless
@@ -85,22 +28,7 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 08 - netmix
-  server: 176.57.215.54
-  port: 37508
-  udp: true
-  type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
-  tls: true
-  reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -108,12 +36,6 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - netmix
   - 🇷🇺 俄罗斯 (Russia) 02 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 03 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 04 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 05 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 06 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 07 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 08 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -121,11 +43,5 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - netmix
   - 🇷🇺 俄罗斯 (Russia) 02 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 03 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 04 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 05 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 06 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 07 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 08 - netmix
 rules:
 - MATCH,PROXIES

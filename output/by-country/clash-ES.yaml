@@ -6,61 +6,54 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - netmix
   server: 5.188.181.201
-  port: 9030
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: 🇪🇸 西班牙 (Spain) 02 - netmix
-  server: 5.188.181.201
   port: 9019
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: GA9KzeEgvfxNrgmM
-- name: 🇪🇸 西班牙 (Spain) 03 - netmix
-  server: 5.188.181.201
-  port: 9014
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: KnJGad3FqTvjqbaX
-- name: 🇪🇸 西班牙 (Spain) 04 - netmix
-  server: 5.188.181.201
-  port: 9003
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-- name: 🇪🇸 西班牙 (Spain) 05 - netmix
-  server: 5.188.181.201
-  port: 9027
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-- name: 🇪🇸 西班牙 (Spain) 06 - netmix
-  server: 5.188.181.201
-  port: 9054
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: 🇪🇸 西班牙 (Spain) 07 - netmix
+- name: 🇪🇸 西班牙 (Spain) 02 - netmix
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 08 - netmix
+- name: 🇪🇸 西班牙 (Spain) 03 - netmix
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 04 - netmix
   server: 5.188.181.201
-  port: 9041
+  port: 9040
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-- name: 🇪🇸 西班牙 (Spain) 09 - netmix
+  password: p9z5BVADH2YFs3MN
+- name: 🇪🇸 西班牙 (Spain) 05 - netmix
+  server: 5.188.181.201
+  port: 9000
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 06 - netmix
+  server: 5.188.181.201
+  port: 9030
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: 🇪🇸 西班牙 (Spain) 07 - netmix
+  server: 5.188.181.201
+  port: 9011
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇪🇸 西班牙 (Spain) 08 - netmix
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -72,7 +65,7 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇪🇸 西班牙 (Spain) 10 - netmix
+- name: 🇪🇸 西班牙 (Spain) 09 - netmix
   server: 194.87.45.118
   port: 443
   udp: true
@@ -83,26 +76,21 @@ proxies:
     public-key: tx_8il-BpG2V95ihFGQfIZPO3rAd3sq51O-hSIgEa04
     short-id: 3989d4c92a195470
   servername: 3146e2t.es15.h1clayd.shop
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 11 - netmix
-  server: 108.181.121.178
-  port: 443
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 10 - netmix
+  server: 5.188.181.201
+  port: 9001
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 12 - netmix
-  server: 196.242.3.9
-  port: 443
+  cipher: aes-256-cfb
+  password: UkXRsXvR6buDMG2Y
+- name: 🇪🇸 西班牙 (Spain) 11 - netmix
+  server: 5.188.181.201
+  port: 9014
   udp: true
-  type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  reality-opts:
-    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-    short-id: 81aa48dc17a132ee
-  servername: c12d96t.es7.h1clayd.click
-  client-fingerprint: ''
+  type: ss
+  cipher: aes-256-cfb
+  password: KnJGad3FqTvjqbaX
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,7 +107,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 - netmix
   - 🇪🇸 西班牙 (Spain) 10 - netmix
   - 🇪🇸 西班牙 (Spain) 11 - netmix
-  - 🇪🇸 西班牙 (Spain) 12 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -136,6 +123,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 09 - netmix
   - 🇪🇸 西班牙 (Spain) 10 - netmix
   - 🇪🇸 西班牙 (Spain) 11 - netmix
-  - 🇪🇸 西班牙 (Spain) 12 - netmix
 rules:
 - MATCH,PROXIES
