@@ -25,14 +25,22 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 02 - netmix",
+      "server": "82.152.132.211",
+      "server_port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - netmix",
       "server": "185.156.44.99",
       "server_port": 443,
       "password": "gf1:gfhysteria2024",
       "tls": {
         "enabled": true,
-        "server_name": "css.rbxcdn.com",
+        "server_name": "www.amazon.com",
         "insecure": true
       }
     },
@@ -42,7 +50,8 @@
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - netmix",
-        "🇷🇴 罗马尼亚 (Romania) 02 - netmix"
+        "🇷🇴 罗马尼亚 (Romania) 02 - netmix",
+        "🇷🇴 罗马尼亚 (Romania) 03 - netmix"
       ]
     },
     {
@@ -50,7 +59,8 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - netmix",
-        "🇷🇴 罗马尼亚 (Romania) 02 - netmix"
+        "🇷🇴 罗马尼亚 (Romania) 02 - netmix",
+        "🇷🇴 罗马尼亚 (Romania) 03 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

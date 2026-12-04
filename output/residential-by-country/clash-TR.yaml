@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: 2022-blake3-aes-256-gcm
-  password: 4kvZP4tB/2+lEz5nwbxbm6LTA91i+7GYKfRguljJsIU=:YdUcxD0soko3QdPJ5i/MQDxyUCYfm4+p4VA+bTysb2s=
+  password: 5kvZP4tB/2+lEz5nwbxbm6LTA91i+7GYKfRguljJsIU=:9aZFFUh2Oln/M71jO2wEQJExF9MJtsdkHg/lUb39ugM=
 proxy-groups:
 - name: PROXIES
   type: select
