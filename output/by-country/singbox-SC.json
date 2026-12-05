@@ -6,6 +6,27 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 01 - netmix",
+      "server": "201.4.100.9",
+      "server_port": 443,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "betmenvpn.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+          "short_id": "29ec2393169cc890"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
       "server": "45.145.56.45",
       "server_port": 443,
       "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
@@ -27,17 +48,20 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
-      "server": "45.145.56.134",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - netmix",
+      "server": "45.145.56.87",
       "server_port": 443,
-      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "uuid": "6ff8a124-831e-457f-b63b-1a87f82fe2cf",
       "tls": {
         "enabled": true,
-        "server_name": "de5.omgcloud.ru",
+        "server_name": "de.omgcloud.ru",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -46,43 +70,42 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - netmix",
-      "server": "201.4.100.9",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "betmenvpn.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - netmix",
-      "server": "1cdc5at.es4.nodegate.club",
+      "server": "ea22e7t.es4.nodegate.club",
       "server_port": 443,
       "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
-      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "1cdc5at.es4.nodegate.club",
+        "server_name": "ea22e7t.es4.nodegate.club",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA",
-          "short_id": "d0507e0658fdb450"
+          "public_key": "tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8",
+          "short_id": "efe2b02155fac1e4"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - netmix",
+      "server": "196.196.149.13",
+      "server_port": 25661,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "drive-spain.peregrine-sub.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
+          "short_id": "515609a16c7e755d"
         }
       }
     },
@@ -94,7 +117,8 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - netmix",
         "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
         "🇸🇨 塞舌尔 (Seychelles) 03 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - netmix"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - netmix",
+        "🇸🇨 塞舌尔 (Seychelles) 05 - netmix"
       ]
     },
     {
@@ -104,7 +128,8 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - netmix",
         "🇸🇨 塞舌尔 (Seychelles) 02 - netmix",
         "🇸🇨 塞舌尔 (Seychelles) 03 - netmix",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - netmix"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - netmix",
+        "🇸🇨 塞舌尔 (Seychelles) 05 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

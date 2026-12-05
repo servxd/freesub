@@ -13,10 +13,39 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - netmix",
-      "server": "netherlandemg.zeromusix.top",
-      "server_port": 6464,
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
-      "password": "I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM"
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - netmix",
+      "server": "62.60.233.117",
+      "server_port": 443,
+      "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mctr.67resserv67.info",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM",
+          "short_id": "7a783e55a35f6335"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - netmix",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iVd4_gzSSRLTplp7b7xeCXSl4XsluTip"
     },
     {
       "type": "selector",
@@ -24,7 +53,9 @@
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - netmix",
-        "🇹🇷 土耳其 (Turkey) 02 - netmix"
+        "🇹🇷 土耳其 (Turkey) 02 - netmix",
+        "🇹🇷 土耳其 (Turkey) 03 - netmix",
+        "🇹🇷 土耳其 (Turkey) 04 - netmix"
       ]
     },
     {
@@ -32,7 +63,9 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - netmix",
-        "🇹🇷 土耳其 (Turkey) 02 - netmix"
+        "🇹🇷 土耳其 (Turkey) 02 - netmix",
+        "🇹🇷 土耳其 (Turkey) 03 - netmix",
+        "🇹🇷 土耳其 (Turkey) 04 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

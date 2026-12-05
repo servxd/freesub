@@ -4,8 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - netmix",
+      "server": "160.187.100.109",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-tw-002.fastervpn.world",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 - netmix",
+      "server": "103.115.109.49",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%253a%252f%252ft.me%252foneclickvpnkeys",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - netmix",
       "server": "156.245.236.104",
       "server_port": 59317,
       "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
@@ -16,19 +40,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 - netmix",
-      "server": "160.187.100.109",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "160.187.100.109",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - netmix",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - netmix",
       "server": "sky1.tw.fastline0927.com",
       "server_port": 443,
       "password": "YlijfGmWucFyK7CWFSvhzNw9",
@@ -39,39 +51,6 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - netmix",
-      "server": "103.115.109.49",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/oneclickvpnkeys",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - netmix",
-      "server": "202.160.76.247",
-      "server_port": 51121,
-      "uuid": "027b3aee-845e-4885-a213-f4b3dedf2635",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg",
-          "short_id": "8a27f139"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -79,8 +58,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - netmix",
         "🇹🇼 中国台湾 (Taiwan) 02 - netmix",
         "🇹🇼 中国台湾 (Taiwan) 03 - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 04 - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 05 - netmix"
+        "🇹🇼 中国台湾 (Taiwan) 04 - netmix"
       ]
     },
     {
@@ -90,8 +68,7 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - netmix",
         "🇹🇼 中国台湾 (Taiwan) 02 - netmix",
         "🇹🇼 中国台湾 (Taiwan) 03 - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 04 - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 05 - netmix"
+        "🇹🇼 中国台湾 (Taiwan) 04 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
