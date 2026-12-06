@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - netmix
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+- name: 🇷🇺 俄罗斯 (Russia) 02 - netmix
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -15,19 +22,7 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - netmix
-  server: 37.235.217.232
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
+  client-fingerprint: ios
 - name: 🇷🇺 俄罗斯 (Russia) 03 - netmix
   server: 176.57.215.54
   port: 37508
@@ -44,6 +39,38 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇷🇺 俄罗斯 (Russia) 04 - netmix
+  server: 159.194.246.98
+  port: 2095
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 05 - netmix
+  server: 159.194.246.98
+  port: 2095
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- name: 🇷🇺 俄罗斯 (Russia) 06 - netmix
+  server: 159.194.246.98
+  port: 2095
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 07 - netmix
+  server: 159.194.246.98
+  port: 2095
+  udp: true
+  type: trojan
+  password: 5GLNLmNZFM
+  sni: 159.194.246.98
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 08 - netmix
   server: 196.196.148.85
   port: 443
   udp: true
@@ -54,14 +81,7 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 05 - netmix
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,6 +92,9 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - netmix
   - 🇷🇺 俄罗斯 (Russia) 04 - netmix
   - 🇷🇺 俄罗斯 (Russia) 05 - netmix
+  - 🇷🇺 俄罗斯 (Russia) 06 - netmix
+  - 🇷🇺 俄罗斯 (Russia) 07 - netmix
+  - 🇷🇺 俄罗斯 (Russia) 08 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,5 +105,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - netmix
   - 🇷🇺 俄罗斯 (Russia) 04 - netmix
   - 🇷🇺 俄罗斯 (Russia) 05 - netmix
+  - 🇷🇺 俄罗斯 (Russia) 06 - netmix
+  - 🇷🇺 俄罗斯 (Russia) 07 - netmix
+  - 🇷🇺 俄罗斯 (Russia) 08 - netmix
 rules:
 - MATCH,PROXIES

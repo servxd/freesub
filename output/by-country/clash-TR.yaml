@@ -11,32 +11,26 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - netmix
+  server: 194.87.41.228
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JU2q16VbzePsdasZEbPXWT
+- name: 🇹🇷 土耳其 (Turkey) 03 - netmix
   server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 (Turkey) 03 - netmix
-  server: 62.60.233.117
-  port: 443
-  udp: true
-  type: vless
-  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM
-    short-id: 7a783e55a35f6335
-  servername: mctr.67resserv67.info
-  client-fingerprint: firefox
 - name: 🇹🇷 土耳其 (Turkey) 04 - netmix
-  server: trtn.fusetea.ir
-  port: 4050
+  server: netherlandemg.zeromusix.top
+  port: 6464
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: iVd4_gzSSRLTplp7b7xeCXSl4XsluTip
+  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
 proxy-groups:
 - name: PROXIES
   type: select
