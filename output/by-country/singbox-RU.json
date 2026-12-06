@@ -4,17 +4,9 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 - netmix",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU="
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - netmix",
-      "server": "edge.bookmai.com",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 - netmix",
+      "server": "37.235.217.114",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
       "flow": "xtls-rprx-vision",
@@ -23,7 +15,28 @@
         "server_name": "mother-earth.fyi",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - netmix",
+      "server": "37.235.217.232",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -35,6 +48,39 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - netmix",
+      "server": "edge.bookmai.com",
+      "server_port": 443,
+      "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mother-earth.fyi",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+          "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - netmix",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - netmix",
       "server": "176.57.215.54",
       "server_port": 37508,
       "uuid": "ef02c262-77a0-429f-8b8f-9eb6ad18f8c0",
@@ -43,7 +89,7 @@
         "server_name": "www.oracle.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -56,70 +102,9 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - netmix",
-      "server": "159.194.246.98",
-      "server_port": 2095,
-      "password": "5GLNLmNZFM",
-      "tls": {
-        "enabled": true,
-        "server_name": "159.194.246.98",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ]
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - netmix",
-      "server": "159.194.246.98",
-      "server_port": 2095,
-      "password": "5GLNLmNZFM",
-      "tls": {
-        "enabled": true,
-        "server_name": "159.194.246.98",
-        "insecure": true,
-        "alpn": [
-          "h2"
-        ]
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - netmix",
-      "server": "159.194.246.98",
-      "server_port": 2095,
-      "password": "5GLNLmNZFM",
-      "tls": {
-        "enabled": true,
-        "server_name": "159.194.246.98",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - netmix",
-      "server": "159.194.246.98",
-      "server_port": 2095,
-      "password": "5GLNLmNZFM",
-      "tls": {
-        "enabled": true,
-        "server_name": "159.194.246.98",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ]
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - netmix",
-      "server": "196.196.148.85",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - netmix",
+      "server": "79.182.70.232",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -146,9 +131,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - netmix",
         "🇷🇺 俄罗斯 (Russia) 04 - netmix",
         "🇷🇺 俄罗斯 (Russia) 05 - netmix",
-        "🇷🇺 俄罗斯 (Russia) 06 - netmix",
-        "🇷🇺 俄罗斯 (Russia) 07 - netmix",
-        "🇷🇺 俄罗斯 (Russia) 08 - netmix"
+        "🇷🇺 俄罗斯 (Russia) 06 - netmix"
       ]
     },
     {
@@ -160,9 +143,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - netmix",
         "🇷🇺 俄罗斯 (Russia) 04 - netmix",
         "🇷🇺 俄罗斯 (Russia) 05 - netmix",
-        "🇷🇺 俄罗斯 (Russia) 06 - netmix",
-        "🇷🇺 俄罗斯 (Russia) 07 - netmix",
-        "🇷🇺 俄罗斯 (Russia) 08 - netmix"
+        "🇷🇺 俄罗斯 (Russia) 06 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

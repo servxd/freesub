@@ -17,20 +17,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: JU2q16VbzePsdasZEbPXWT
-- name: 🇹🇷 土耳其 (Turkey) 03 - netmix
-  server: tr.subscriptionservice.ir
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-- name: 🇹🇷 土耳其 (Turkey) 04 - netmix
-  server: netherlandemg.zeromusix.top
-  port: 6464
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
 proxy-groups:
 - name: PROXIES
   type: select
@@ -38,8 +24,6 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - netmix
   - 🇹🇷 土耳其 (Turkey) 02 - netmix
-  - 🇹🇷 土耳其 (Turkey) 03 - netmix
-  - 🇹🇷 土耳其 (Turkey) 04 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -47,7 +31,5 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - netmix
   - 🇹🇷 土耳其 (Turkey) 02 - netmix
-  - 🇹🇷 土耳其 (Turkey) 03 - netmix
-  - 🇹🇷 土耳其 (Turkey) 04 - netmix
 rules:
 - MATCH,PROXIES

@@ -7,9 +7,9 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - netmix",
       "server": "185.135.86.175",
-      "server_port": 9068,
+      "server_port": 9082,
       "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
+      "password": "45xgMgm386pjWjTx"
     },
     {
       "type": "shadowsocks",
@@ -23,9 +23,9 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - netmix",
       "server": "185.135.86.175",
-      "server_port": 9082,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "45xgMgm386pjWjTx"
+      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "shadowsocks",
@@ -39,9 +39,9 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - netmix",
       "server": "185.135.86.175",
-      "server_port": 9033,
+      "server_port": 9017,
       "method": "aes-256-cfb",
-      "password": "UTJA57ypk2XKQpnm"
+      "password": "HAVAdE3nXhqA5nHp"
     },
     {
       "type": "shadowsocks",
@@ -55,49 +55,13 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - netmix",
       "server": "185.135.86.175",
-      "server_port": 9094,
-      "method": "aes-256-cfb",
-      "password": "rpgbNnU9rDDU4aWZ"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - netmix",
-      "server": "185.135.86.175",
-      "server_port": 9017,
-      "method": "aes-256-cfb",
-      "password": "HAVAdE3nXhqA5nHp"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - netmix",
-      "server": "185.135.86.175",
       "server_port": 9086,
       "method": "aes-256-cfb",
       "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 10 - netmix",
-      "server": "s3.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "s3.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 11 - netmix",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - netmix",
       "server": "dl.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
@@ -117,7 +81,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 12 - netmix",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - netmix",
       "server": "195.123.213.28",
       "server_port": 443,
       "uuid": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
@@ -149,10 +113,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 06 - netmix",
         "🇱🇻 拉脱维亚 (Latvia) 07 - netmix",
         "🇱🇻 拉脱维亚 (Latvia) 08 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 09 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 10 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 11 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 12 - netmix"
+        "🇱🇻 拉脱维亚 (Latvia) 09 - netmix"
       ]
     },
     {
@@ -167,10 +128,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 06 - netmix",
         "🇱🇻 拉脱维亚 (Latvia) 07 - netmix",
         "🇱🇻 拉脱维亚 (Latvia) 08 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 09 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 10 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 11 - netmix",
-        "🇱🇻 拉脱维亚 (Latvia) 12 - netmix"
+        "🇱🇻 拉脱维亚 (Latvia) 09 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
