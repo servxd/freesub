@@ -79,31 +79,42 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 06 - netmix",
-      "server": "uae.unixzone.us",
-      "server_port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
+      "server": "212.192.3.113",
+      "server_port": 9543,
+      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
         }
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 07 - netmix",
+      "server": "89.125.151.127",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "2RXtncRmxOCPnNJvr9E2Ko"
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 08 - netmix",
       "server": "static.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
         "server_name": "static.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "insecure": false
       },
       "transport": {
         "type": "ws",
@@ -112,7 +123,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 08 - netmix",
+      "tag": "🇦🇪 阿联酋 (UAE) 09 - netmix",
       "server": "blob.plumstatic.com",
       "server_port": 443,
       "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
@@ -131,12 +142,18 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 09 - netmix",
-      "server": "89.125.151.127",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "2RXtncRmxOCPnNJvr9E2Ko"
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 10 - netmix",
+      "server": "84.235.244.108",
+      "server_port": 22573,
+      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
+        }
+      }
     },
     {
       "type": "selector",
@@ -151,7 +168,8 @@
         "🇦🇪 阿联酋 (UAE) 06 - netmix",
         "🇦🇪 阿联酋 (UAE) 07 - netmix",
         "🇦🇪 阿联酋 (UAE) 08 - netmix",
-        "🇦🇪 阿联酋 (UAE) 09 - netmix"
+        "🇦🇪 阿联酋 (UAE) 09 - netmix",
+        "🇦🇪 阿联酋 (UAE) 10 - netmix"
       ]
     },
     {
@@ -166,7 +184,8 @@
         "🇦🇪 阿联酋 (UAE) 06 - netmix",
         "🇦🇪 阿联酋 (UAE) 07 - netmix",
         "🇦🇪 阿联酋 (UAE) 08 - netmix",
-        "🇦🇪 阿联酋 (UAE) 09 - netmix"
+        "🇦🇪 阿联酋 (UAE) 09 - netmix",
+        "🇦🇪 阿联酋 (UAE) 10 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

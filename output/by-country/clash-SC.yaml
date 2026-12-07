@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - netmix
-  server: 201.4.100.9
-  port: 443
-  udp: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - netmix
   server: 45.145.56.45
   port: 443
   udp: true
@@ -30,21 +17,8 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - netmix
-  server: 1cdc5at.es4.nodegate.club
-  port: 443
-  udp: true
-  type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: R3qz4EGhV19ZuadMRyVOLYYDS2HAVOKYIBfwdVps8EA
-    short-id: d0507e0658fdb450
-  servername: 1cdc5at.es4.nodegate.club
-  client-fingerprint: chrome
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - netmix
-  server: 196.196.149.13
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - netmix
+  server: 196.199.122.3
   port: 25661
   udp: true
   type: vless
@@ -55,6 +29,19 @@ proxies:
     public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
     short-id: 515609a16c7e755d
   servername: drive-spain.peregrine-sub.net
+  client-fingerprint: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - netmix
+  server: 179.255.176.26
+  port: 20113
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY
+    short-id: fcfff30694e4a94b
+  servername: betmenvpn.store
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -64,7 +51,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - netmix
   - 🇸🇨 塞舌尔 (Seychelles) 02 - netmix
   - 🇸🇨 塞舌尔 (Seychelles) 03 - netmix
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,6 +59,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - netmix
   - 🇸🇨 塞舌尔 (Seychelles) 02 - netmix
   - 🇸🇨 塞舌尔 (Seychelles) 03 - netmix
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - netmix
 rules:
 - MATCH,PROXIES
