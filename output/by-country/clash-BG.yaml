@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - netmix
   server: 213.183.63.60
-  port: 9054
+  port: 9049
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
+  password: PRBf4BS2HvJqtWxY
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - netmix
   server: 213.183.63.60
   port: 9085
@@ -19,6 +19,13 @@ proxies:
   cipher: aes-256-cfb
   password: 9ej82EKe2gq7gLAM
 - name: 🇧🇬 保加利亚 (Bulgaria) 03 - netmix
+  server: 213.183.63.60
+  port: 9061
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 4R3hUfZ2FHhDmNcP
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 - netmix
   server: 195.123.226.21
   port: 443
   udp: true
@@ -31,7 +38,7 @@ proxies:
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 04 - netmix
+- name: 🇧🇬 保加利亚 (Bulgaria) 05 - netmix
   server: 170.168.43.28
   port: 443
   udp: true
@@ -44,27 +51,7 @@ proxies:
     short-id: c8ac2d3510a3907b
   servername: betmenvpn.store
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 05 - netmix
-  server: 213.183.63.60
-  port: 9098
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
 - name: 🇧🇬 保加利亚 (Bulgaria) 06 - netmix
-  server: 194.147.88.91
-  port: 20116
-  udp: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
-    short-id: c8ac2d3510a3907b
-  servername: betmenvpn.store
-  client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 07 - netmix
   server: mirror.plumstatic.com
   port: 443
   udp: true
@@ -77,7 +64,7 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇧🇬 保加利亚 (Bulgaria) 08 - netmix
+- name: 🇧🇬 保加利亚 (Bulgaria) 07 - netmix
   server: assets2.plumstatic.com
   port: 443
   udp: true
@@ -102,7 +89,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 05 - netmix
   - 🇧🇬 保加利亚 (Bulgaria) 06 - netmix
   - 🇧🇬 保加利亚 (Bulgaria) 07 - netmix
-  - 🇧🇬 保加利亚 (Bulgaria) 08 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -115,6 +101,5 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 05 - netmix
   - 🇧🇬 保加利亚 (Bulgaria) 06 - netmix
   - 🇧🇬 保加利亚 (Bulgaria) 07 - netmix
-  - 🇧🇬 保加利亚 (Bulgaria) 08 - netmix
 rules:
 - MATCH,PROXIES

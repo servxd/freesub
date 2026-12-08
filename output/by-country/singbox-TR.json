@@ -4,19 +4,32 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - netmix",
-      "server": "194.87.41.228",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "JU2q16VbzePsdasZEbPXWT"
+      "server": "188.132.174.237",
+      "server_port": 44309,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - netmix",
-      "server": "188.132.174.237",
-      "server_port": 44309,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+      "server": "144.31.130.96",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -27,12 +40,11 @@
       "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - netmix",
-      "server": "trtn.fusetea.ir",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iVd4_gzSSRLTplp7b7xeCXSl4XsluTip"
+      "server": "188.132.174.237",
+      "server_port": 55164,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
       "type": "selector",
