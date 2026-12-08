@@ -12,20 +12,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - netmix
-  server: 62.93.166.155
-  port: 52014
+  server: 138.199.55.230
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: safari
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 03 - netmix
-  server: 138.199.55.246
+  server: 62.93.166.155
   port: 52014
   udp: true
   type: vless
@@ -38,18 +36,20 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 04 - netmix
-  server: 62.93.166.168
-  port: 52014
+  server: 88.216.130.52
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+    public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+    short-id: d1a124bd123d6fd6
+  servername: cloud.on3ok.com
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: api.v1.StreamService
 - name: 🇸🇪 瑞典 (Sweden) 05 - netmix
   server: 62.93.166.184
   port: 1270
@@ -62,32 +62,47 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 06 - netmix
-  server: 138.199.55.230
-  port: 1270
+  server: 138.199.55.246
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: edge
 - name: 🇸🇪 瑞典 (Sweden) 07 - netmix
-  server: multirouterapp.com
+  server: 88.216.130.35
   port: 443
   udp: true
   type: vless
-  uuid: 8256a060-f82a-45b6-88e9-311f2c722521
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
   tls: true
   reality-opts:
-    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
-    short-id: a1b2c3d4e5f6a7b8
-  servername: my.lunarchaff.com
-  client-fingerprint: firefox
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: 1ffa7edc68cbee82
+  servername: store.shiftsforge.com
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: moktana.net.v1.StreamService
+    grpc-service-name: sync.v1.RelayService
 - name: 🇸🇪 瑞典 (Sweden) 08 - netmix
+  server: 62.93.166.168
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 09 - netmix
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -99,19 +114,20 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 09 - netmix
-  server: 6d0d3ct.se5.h1clayd.shop
+- name: 🇸🇪 瑞典 (Sweden) 10 - netmix
+  server: 212.2.36.103
   port: 443
   udp: true
   type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 10 - netmix
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 11 - netmix
   server: 177.3.209.36
   port: 443
   udp: true
@@ -126,6 +142,18 @@ proxies:
     path: /ws-direct-se3
     headers:
       Host: se3.mmgse.dynv6.net
+- name: 🇸🇪 瑞典 (Sweden) 12 - netmix
+  server: 196.196.148.227
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -141,6 +169,8 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - netmix
   - 🇸🇪 瑞典 (Sweden) 09 - netmix
   - 🇸🇪 瑞典 (Sweden) 10 - netmix
+  - 🇸🇪 瑞典 (Sweden) 11 - netmix
+  - 🇸🇪 瑞典 (Sweden) 12 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -156,5 +186,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - netmix
   - 🇸🇪 瑞典 (Sweden) 09 - netmix
   - 🇸🇪 瑞典 (Sweden) 10 - netmix
+  - 🇸🇪 瑞典 (Sweden) 11 - netmix
+  - 🇸🇪 瑞典 (Sweden) 12 - netmix
 rules:
 - MATCH,PROXIES

@@ -7,7 +7,7 @@
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - netmix",
       "server": "188.132.174.237",
-      "server_port": 44309,
+      "server_port": 55164,
       "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
@@ -42,9 +42,28 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - netmix",
-      "server": "188.132.174.237",
-      "server_port": 55164,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+      "server": "78.135.73.190",
+      "server_port": 443,
+      "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
+      "tls": {
+        "enabled": true,
+        "server_name": "direct-turkey.gamecenter-apple.info",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/2PDrNF7CCXQrRUSXflJ1Mw3l",
+        "headers": {
+          "Host": "direct-turkey.gamecenter-apple.info"
+        }
+      }
     },
     {
       "type": "selector",
