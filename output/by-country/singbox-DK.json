@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇶 IQ 01 - netmix",
-      "server": "81.90.25.216",
+      "tag": "🇩🇰 丹麦 (Denmark) 01 - netmix",
+      "server": "9.205.153.93",
       "server_port": 443,
-      "uuid": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "uuid": "4001213f-540e-42b3-8b70-b812a6ae981f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "gm2.cdnbeelinebp.space",
+        "server_name": "www.msftconnecttest.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY",
-          "short_id": "072e288e84e5dd58"
+          "public_key": "2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg",
+          "short_id": "3e58f1cd0d95a553"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇶 IQ 01 - netmix"
+        "🇩🇰 丹麦 (Denmark) 01 - netmix"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇶 IQ 01 - netmix"
+        "🇩🇰 丹麦 (Denmark) 01 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

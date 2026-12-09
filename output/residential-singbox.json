@@ -4,32 +4,29 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - netmix",
-      "server": "er8u54dh.df6h451rh.xin",
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix",
+      "server": "6eceedt.tr2.safetunn.shop",
       "server_port": 443,
-      "password": "2902c46c8493",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "px.ads.linkedin.com",
-        "insecure": true
+        "server_name": "6eceedt.tr2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY",
+          "short_id": "35743ad235e9b7aa"
+        }
       }
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - netmix",
-      "server": "a54ge.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.microsoft.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - netmix",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - netmix",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -41,7 +38,7 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - netmix",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - netmix",
       "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -53,7 +50,7 @@
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - netmix",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - netmix",
       "server": "rtifgjdr.df6h451rh.xin",
       "server_port": 443,
       "password": "2902c46c8493",
@@ -68,22 +65,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - netmix",
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - netmix",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - netmix",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - netmix"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - netmix"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇼 中国台湾 (Taiwan) 01 (家宽) - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - netmix",
+        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - netmix",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - netmix",
         "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - netmix",
-        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - netmix",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - netmix"
+        "🇹🇼 中国台湾 (Taiwan) 04 (家宽) - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

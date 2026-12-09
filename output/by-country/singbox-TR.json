@@ -6,13 +6,6 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - netmix",
-      "server": "188.132.174.237",
-      "server_port": 55164,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - netmix",
       "server": "144.31.130.96",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -32,16 +25,20 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - netmix",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+      "type": "hysteria2",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - netmix",
+      "server": "tr-bur-01.theunknows.com",
+      "server_port": 444,
+      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr-bur-01.theunknows.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - netmix",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - netmix",
       "server": "78.135.73.190",
       "server_port": 443,
       "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
@@ -66,6 +63,22 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - netmix",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - netmix",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -73,7 +86,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - netmix",
         "🇹🇷 土耳其 (Turkey) 02 - netmix",
         "🇹🇷 土耳其 (Turkey) 03 - netmix",
-        "🇹🇷 土耳其 (Turkey) 04 - netmix"
+        "🇹🇷 土耳其 (Turkey) 04 - netmix",
+        "🇹🇷 土耳其 (Turkey) 05 - netmix"
       ]
     },
     {
@@ -83,7 +97,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - netmix",
         "🇹🇷 土耳其 (Turkey) 02 - netmix",
         "🇹🇷 土耳其 (Turkey) 03 - netmix",
-        "🇹🇷 土耳其 (Turkey) 04 - netmix"
+        "🇹🇷 土耳其 (Turkey) 04 - netmix",
+        "🇹🇷 土耳其 (Turkey) 05 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

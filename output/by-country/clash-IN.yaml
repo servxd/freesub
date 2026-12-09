@@ -5,6 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - netmix
+  server: 93.152.217.175
+  port: 443
+  udp: true
+  type: vless
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 02 - netmix
+  server: 178.212.35.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 03 - netmix
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -15,20 +40,8 @@ proxies:
     public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 02 - netmix
-  server: in.smrtai.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 03 - netmix
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 04 - netmix
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -39,6 +52,18 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 05 - netmix
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  udp: true
+  type: vless
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /c54a815e676d9acc
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,6 +72,8 @@ proxy-groups:
   - 🇮🇳 印度 (India) 01 - netmix
   - 🇮🇳 印度 (India) 02 - netmix
   - 🇮🇳 印度 (India) 03 - netmix
+  - 🇮🇳 印度 (India) 04 - netmix
+  - 🇮🇳 印度 (India) 05 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +82,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 01 - netmix
   - 🇮🇳 印度 (India) 02 - netmix
   - 🇮🇳 印度 (India) 03 - netmix
+  - 🇮🇳 印度 (India) 04 - netmix
+  - 🇮🇳 印度 (India) 05 - netmix
 rules:
 - MATCH,PROXIES
