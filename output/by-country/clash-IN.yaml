@@ -5,31 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - netmix
-  server: 93.152.217.175
-  port: 443
+  server: 172.105.39.124
+  port: 7002
   udp: true
-  type: vless
-  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
-  tls: true
-  servername: insightfailover.ratethatrestaurant.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /media/ws/
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
 - name: 🇮🇳 印度 (India) 02 - netmix
-  server: 178.212.35.198
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 03 - netmix
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -41,7 +23,7 @@ proxies:
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
   client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 04 - netmix
+- name: 🇮🇳 印度 (India) 03 - netmix
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -52,18 +34,55 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 05 - netmix
-  server: xray-ikmqcro3-rapid-river-6.cloady.io
+- name: 🇮🇳 印度 (India) 04 - netmix
+  server: 178.212.35.198
   port: 443
   udp: true
   type: vless
-  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   tls: true
-  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇮🇳 印度 (India) 05 - netmix
+  server: 93.152.217.175
+  port: 443
+  udp: true
+  type: vless
+  uuid: cb37b50d-6568-0003-a138-793bc34e02ca
+  tls: true
+  servername: insightfailover.ratethatrestaurant.org
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /c54a815e676d9acc
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 06 - netmix
+  server: xray-dmr3b3hy-calm-maple-7.cloady.io
+  port: 443
+  udp: true
+  type: vless
+  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
+  tls: true
+  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /0175469f14317d82
+- name: 🇮🇳 印度 (India) 07 - netmix
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -74,6 +93,8 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - netmix
   - 🇮🇳 印度 (India) 04 - netmix
   - 🇮🇳 印度 (India) 05 - netmix
+  - 🇮🇳 印度 (India) 06 - netmix
+  - 🇮🇳 印度 (India) 07 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -84,5 +105,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - netmix
   - 🇮🇳 印度 (India) 04 - netmix
   - 🇮🇳 印度 (India) 05 - netmix
+  - 🇮🇳 印度 (India) 06 - netmix
+  - 🇮🇳 印度 (India) 07 - netmix
 rules:
 - MATCH,PROXIES

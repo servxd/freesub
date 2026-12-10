@@ -6,9 +6,9 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - netmix",
-      "server": "vde.b.qaz.it.com",
+      "server": "132.243.242.216",
       "server_port": 9543,
-      "uuid": "a9b542bb-38ef-4cb4-9bba-0741f84222af",
+      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -27,7 +27,7 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 02 - netmix",
-      "server": "132.243.242.216",
+      "server": "132.243.242.40",
       "server_port": 9543,
       "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
       "flow": "xtls-rprx-vision",
@@ -36,7 +36,7 @@
         "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,

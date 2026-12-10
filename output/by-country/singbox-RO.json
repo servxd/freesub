@@ -4,16 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - netmix",
-      "server": "72.5.43.195",
-      "server_port": 443,
-      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
-      "tls": {
-        "enabled": true,
-        "server_name": "buch-3.turbo-tunnel.com",
-        "insecure": true
-      }
+      "server": "82.152.132.211",
+      "server_port": 8044,
+      "method": "chacha20-ietf-poly1305",
+      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
       "type": "vless",
@@ -44,7 +40,19 @@
       "password": "gf1:gfhysteria2024",
       "tls": {
         "enabled": true,
-        "server_name": "css.rbxcdn.com",
+        "server_name": "www.amazon.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 04 - netmix",
+      "server": "72.5.43.195",
+      "server_port": 443,
+      "password": "9f1c560b-441f-40a4-a5fd-14b81b53838e",
+      "tls": {
+        "enabled": true,
+        "server_name": "buch-3.turbo-tunnel.com",
         "insecure": true
       }
     },
@@ -55,7 +63,8 @@
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - netmix",
         "🇷🇴 罗马尼亚 (Romania) 02 - netmix",
-        "🇷🇴 罗马尼亚 (Romania) 03 - netmix"
+        "🇷🇴 罗马尼亚 (Romania) 03 - netmix",
+        "🇷🇴 罗马尼亚 (Romania) 04 - netmix"
       ]
     },
     {
@@ -64,7 +73,8 @@
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - netmix",
         "🇷🇴 罗马尼亚 (Romania) 02 - netmix",
-        "🇷🇴 罗马尼亚 (Romania) 03 - netmix"
+        "🇷🇴 罗马尼亚 (Romania) 03 - netmix",
+        "🇷🇴 罗马尼亚 (Romania) 04 - netmix"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
