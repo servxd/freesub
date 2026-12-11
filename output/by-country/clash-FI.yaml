@@ -5,32 +5,45 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - netmix
+  server: 65.109.182.74
+  port: 8585
+  udp: true
+  type: vless
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+- name: 🇫🇮 芬兰 (Finland) 02 - netmix
+  server: 45.15.165.61
+  port: 443
+  udp: true
+  type: vless
+  uuid: fab71197-5598-4a76-bbae-2fa987aee399
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0
+    short-id: 2d68a3ea032368b8
+  servername: fi.nepulsed.org
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - netmix
+  server: 85.192.48.101
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-139b-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: fin1.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - netmix
   server: 213.176.92.148
   port: 40647
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 02 - netmix
-  server: 65.109.182.74
-  port: 8585
-  udp: true
-  type: vless
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-- name: 🇫🇮 芬兰 (Finland) 03 - netmix
-  server: storage-finland.peregrine-sub.net
-  port: 25353
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 04 - netmix
+- name: 🇫🇮 芬兰 (Finland) 05 - netmix
   server: 77.83.247.149
   port: 443
   udp: true
@@ -43,6 +56,14 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - netmix
+  server: fi3.nihaoschool.space
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0456b119-77f5-4262-9220-a4ce928de66a
+  sni: fi3.nihaoschool.space
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -52,6 +73,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - netmix
   - 🇫🇮 芬兰 (Finland) 03 - netmix
   - 🇫🇮 芬兰 (Finland) 04 - netmix
+  - 🇫🇮 芬兰 (Finland) 05 - netmix
+  - 🇫🇮 芬兰 (Finland) 06 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,5 +84,7 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 02 - netmix
   - 🇫🇮 芬兰 (Finland) 03 - netmix
   - 🇫🇮 芬兰 (Finland) 04 - netmix
+  - 🇫🇮 芬兰 (Finland) 05 - netmix
+  - 🇫🇮 芬兰 (Finland) 06 - netmix
 rules:
 - MATCH,PROXIES

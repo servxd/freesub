@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: yZiPrr484OdSYcivDUv+UIygwvyW+HQYytKsIgTw9tU=
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - netmix
   server: 103.88.243.142
   port: 11592
@@ -32,21 +32,6 @@ proxies:
     short-id: 2c88f347d4db6b6c
   servername: 9a7c6ct.msk5.hopnode.icu
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 04 - netmix
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
-  tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,7 +40,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - netmix
   - 🇷🇺 俄罗斯 (Russia) 02 - netmix
   - 🇷🇺 俄罗斯 (Russia) 03 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 04 - netmix
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,6 +48,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - netmix
   - 🇷🇺 俄罗斯 (Russia) 02 - netmix
   - 🇷🇺 俄罗斯 (Russia) 03 - netmix
-  - 🇷🇺 俄罗斯 (Russia) 04 - netmix
 rules:
 - MATCH,PROXIES

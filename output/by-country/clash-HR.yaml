@@ -13,6 +13,7 @@ proxies:
   tls: true
   servername: cloud-3ijg.sagereef.org
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
@@ -38,7 +39,7 @@ proxies:
   tls: true
   servername: pages-q2dd.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
